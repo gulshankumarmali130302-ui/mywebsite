@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Metal Range Engineering Pvt Ltd</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+
+    *{
+      font-family: 'Inter', sans-serif;
+    }
+
+    html{
+      scroll-behavior:smooth;
+    }
+
+    body{
+      background:black;
+      color:white;
+    }
+
+    .hero-bg{
+      background:
+      linear-gradient(rgba(0,0,0,.75),rgba(0,0,0,.75)),
+      url('https://images.unsplash.com/photo-1517048676732-d65bc937f952?q=80&w=1600&auto=format&fit=crop');
+
+      background-size:cover;
+      background-position:center;
+    }
+
+    .glass{
+      backdrop-filter:blur(12px);
+      background:rgba(255,255,255,0.05);
+      border:1px solid rgba(255,255,255,0.08);
+    }
+
+    .service-card:hover{
+      transform:translateY(-10px);
+      transition:.4s ease;
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<header class="fixed top-0 left-0 w-full z-50 bg-black/80 backdrop-blur-lg border-b border-white/10">
+
+  <div class="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
+
+    <!-- LOGO -->
+
+    <div>
+
+      <h1 class="text-3xl font-extrabold">
+        <span class="text-orange-500">METAL</span> RANGE
+      </h1>
+
+      <p class="text-xs tracking-[3px] text-gray-400">
+        ENGINEERING PVT LTD
+      </p>
+
+    </div>
+
+    <!-- DESKTOP MENU -->
+
+    <nav class="hidden md:flex items-center gap-8 font-medium text-sm">
+
+      <a href="index.html" class="hover:text-orange-500 transition">
+        HOME
+      </a>
+
+    <a href="about.html" class="hover:text-orange-500 transition">
+  ABOUT US
+</a>
+
+      
+
+      <a href="products.html" class="hover:text-orange-500 transition">
+        PRODUCTS
+      </a>
+
+      <a href="oem-manufacturing.html" class="hover:text-orange-500 transition">
+        OEM
+      </a>
+
+      <a href="manufacturing-process.html" class="hover:text-orange-500 transition">
+        PROCESS
+      </a>
+
+      <a href="gallery.html" class="hover:text-orange-500 transition">
+        GALLERY
+      </a>
+
+      <a href="export-markets.html" class="hover:text-orange-500 transition">
+        EXPORT
+      </a>
+
+      <a href="#contact" class="hover:text-orange-500 transition">
+        CONTACT
+      </a>
+
+    </nav>
+
+    <!-- BUTTON -->
+
+    <a href="#contact"
+    class="hidden md:inline-block bg-orange-500 hover:bg-orange-600 transition px-7 py-3 rounded-lg font-semibold">
+
+      GET A QUOTE
+
+    </a>
+
+    <!-- MOBILE BUTTON -->
+
+    <button id="menuBtn" class="md:hidden text-3xl">
+      ☰
+    </button>
+
+  </div>
+
+  <!-- MOBILE MENU -->
+
+  <div id="mobileMenu" class="hidden md:hidden px-6 pb-5 bg-black">
+
+    <div class="flex flex-col gap-5 text-sm font-medium">
+
+      <a href="index.html">HOME</a>
+
+      <a href="about.html">ABOUT US</a>
+
+      <a href="products.html"> PRODUCTS</a>
+
+      <a href="oem-manufacturing.html">OEM</a>
+
+      <a href="#contact">CONTACT</a>
+
+    </div>
+
+  </div>
+
+</header>
+
+<!-- HERO -->
+
+<section id="home" class="hero-bg min-h-screen flex items-center pt-28">
+
+  <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-16 items-center">
+
+    <!-- LEFT -->
+
+    <div>
+
+      <p class="uppercase tracking-[4px] text-orange-400 text-sm mb-5">
+
+        Welcome to Metal Range Engineering Pvt Ltd
+
+      </p>
+
+      <h1 class="text-5xl md:text-7xl font-extrabold leading-tight mb-8">
+
+        Precision <span class="text-orange-500">Engineering</span><br>
+        For Global Manufacturing
+
+      </h1>
+
+      <p class="text-gray-300 text-lg leading-8 mb-10 max-w-2xl">
+
+        Metal Range Engineering Pvt Ltd is a trusted Indian fabrication and engineering company manufacturing export-quality trailer structures, aluminum products, bull bars and heavy-duty steel assemblies for global industrial markets.
+
+      </p>
+
+      <div class="flex flex-wrap gap-5">
+
+        <a href="#services"
+        class="bg-orange-500 hover:bg-orange-600 px-8 py-4 rounded-lg font-semibold transition">
+
+          Explore Services
+
+        </a>
+
+        <a href="about.html"
+        class="border border-white/20 hover:bg-white hover:text-black px-8 py-4 rounded-lg font-semibold transition">
+
+          About Company
+
+        </a>
+
+      </div>
+
+    </div>
+
+    <!-- RIGHT STATS -->
+
+    <div class="grid grid-cols-2 gap-5">
+
+      <div class="glass p-6 rounded-3xl">
+
+        <h2 class="text-5xl font-bold text-orange-400 mb-2">
+          15+
+        </h2>
+
+        <p class="text-gray-300">
+          Years Experience
+        </p>
+
+      </div>
+
+      <div class="glass p-6 rounded-3xl mt-10">
+
+        <h2 class="text-5xl font-bold text-orange-400 mb-2">
+          500+
+        </h2>
+
+        <p class="text-gray-300">
+          Completed Projects
+        </p>
+
+      </div>
+
+      <div class="glass p-6 rounded-3xl -mt-6">
+
+        <h2 class="text-5xl font-bold text-orange-400 mb-2">
+          98%
+        </h2>
+
+        <p class="text-gray-300">
+          Client Satisfaction
+        </p>
+
+      </div>
+
+      <div class="glass p-6 rounded-3xl">
+
+        <h2 class="text-5xl font-bold text-orange-400 mb-2">
+          24/7
+        </h2>
+
+        <p class="text-gray-300">
+          Technical Support
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section class="py-28 bg-zinc-950">
+
+  <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-16 items-center">
+
+    <div>
+
+      <img
+      src="https://images.unsplash.com/photo-1513828583688-c52646db42da?q=80&w=1400&auto=format&fit=crop"
+      class="rounded-3xl shadow-2xl h-[600px] w-full object-cover">
+
+    </div>
+
+    <div>
+
+      <p class="uppercase tracking-[4px] text-orange-400 text-sm mb-5">
+
+        About Company
+
+      </p>
+
+      <h2 class="text-4xl md:text-5xl font-extrabold leading-tight mb-8">
+
+        Engineering Future Through Innovation
+
+      </h2>
+
+      <p class="text-gray-400 leading-8 mb-8">
+
+        We combine modern fabrication technology with skilled workmanship to deliver high-quality steel and aluminum products for international markets.
+
+      </p>
+
+      <div class="grid sm:grid-cols-2 gap-5">
+
+        <div class="bg-black p-5 rounded-2xl border border-white/10">
+
+          <h3 class="font-bold text-xl mb-2">
+            Precision Engineering
+          </h3>
+
+          <p class="text-gray-400 text-sm">
+            High-strength fabrication systems with global manufacturing standards.
+          </p>
+
+        </div>
+
+        <div class="bg-black p-5 rounded-2xl border border-white/10">
+
+          <h3 class="font-bold text-xl mb-2">
+            Export Quality
+          </h3>
+
+          <p class="text-gray-400 text-sm">
+            Reliable production consistency and international-grade fabrication quality.
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- SERVICES -->
+
+<section id="services" class="py-28 bg-black">
+
+  <div class="max-w-7xl mx-auto px-6">
+
+    <div class="text-center mb-16">
+
+      <p class="uppercase tracking-[4px] text-orange-400 text-sm mb-4">
+
+        Our Services
+
+      </p>
+
+      <h2 class="text-4xl md:text-5xl font-extrabold">
+
+        What We Manufacture
+
+      </h2>
+
+    </div>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+      <!-- CARD 1 -->
+
+      <div class="service-card bg-zinc-950 p-8 rounded-3xl border border-white/10 transition duration-500">
+
+        <div class="text-orange-400 text-5xl mb-6">
+          🚛
+        </div>
+
+        <h3 class="text-2xl font-bold mb-4">
+          Trailer Structures
+        </h3>
+
+        <p class="text-gray-400 leading-7">
+
+          We manufacture strong and reliable trailer chassis and transport structures for international markets.
+
+        </p>
+
+      </div>
+
+      <!-- CARD 2 -->
+
+      <div class="service-card bg-zinc-950 p-8 rounded-3xl border border-white/10 transition duration-500">
+
+        <div class="text-orange-400 text-5xl mb-6">
+          🏗️
+        </div>
+
+        <h3 class="text-2xl font-bold mb-4">
+          Steel Fabrication
+        </h3>
+
+        <p class="text-gray-400 leading-7">
+
+          Heavy-duty steel fabrication solutions designed for industrial strength and long-term durability.
+
+        </p>
+
+      </div>
+
+      <!-- CARD 3 -->
+
+      <div class="service-card bg-zinc-950 p-8 rounded-3xl border border-white/10 transition duration-500">
+
+        <div class="text-orange-400 text-5xl mb-6">
+          ⚙️
+        </div>
+
+        <h3 class="text-2xl font-bold mb-4">
+          Aluminum Products
+        </h3>
+
+        <p class="text-gray-400 leading-7">
+
+          High-quality aluminum fabricated products with precision engineering and export-grade finishing.
+
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- PROJECTS -->
+
+<section id="projects" class="py-28 bg-zinc-950">
+
+  <div class="max-w-7xl mx-auto px-6">
+
+    <div class="flex flex-col md:flex-row justify-between items-center mb-16 gap-6">
+
+      <div>
+
+        <p class="uppercase tracking-[4px] text-orange-400 text-sm mb-3">
+
+          Recent Projects
+
+        </p>
+
+        <h2 class="text-4xl md:text-5xl font-extrabold">
+
+          Manufacturing Excellence
+
+        </h2>
+
+      </div>
+
+      <button class="bg-orange-500 hover:bg-orange-600 px-7 py-3 rounded-lg font-semibold transition">
+
+        View Projects
+
+      </button>
+
+    </div>
+
+    <div class="grid lg:grid-cols-3 gap-8">
+
+      <div class="overflow-hidden rounded-3xl group relative">
+
+        <img
+        src="https://images.unsplash.com/photo-1509391366360-2e959784a276?q=80&w=1400&auto=format&fit=crop"
+        class="h-[450px] w-full object-cover group-hover:scale-110 transition duration-700">
+
+      </div>
+
+      <div class="overflow-hidden rounded-3xl group relative">
+
+        <img
+        src="https://images.unsplash.com/photo-1513828583688-c52646db42da?q=80&w=1400&auto=format&fit=crop"
+        class="h-[450px] w-full object-cover group-hover:scale-110 transition duration-700">
+
+      </div>
+
+      <div class="overflow-hidden rounded-3xl group relative">
+
+        <img
+        src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?q=80&w=1400&auto=format&fit=crop"
+        class="h-[450px] w-full object-cover group-hover:scale-110 transition duration-700">
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact" class="py-28 bg-black">
+
+  <div class="max-w-5xl mx-auto px-6 text-center">
+
+    <p class="uppercase tracking-[4px] text-orange-400 text-sm mb-4">
+
+      Contact Us
+
+    </p>
+
+    <h2 class="text-4xl md:text-5xl font-extrabold mb-6">
+
+      Let’s Build Something Great
+
+    </h2>
+
+    <p class="text-gray-400 max-w-2xl mx-auto leading-8 mb-12">
+
+      Contact our expert engineering team today for consultation, planning and manufacturing solutions.
+
+    </p>
+
+    <form class="grid md:grid-cols-2 gap-6 text-left">
+
+      <input type="text" placeholder="Your Name"
+      class="bg-zinc-950 border border-white/10 rounded-2xl px-5 py-4 outline-none focus:border-orange-500">
+
+      <input type="email" placeholder="Your Email"
+      class="bg-zinc-950 border border-white/10 rounded-2xl px-5 py-4 outline-none focus:border-orange-500">
+
+      <input type="text" placeholder="Phone Number"
+      class="bg-zinc-950 border border-white/10 rounded-2xl px-5 py-4 outline-none focus:border-orange-500 md:col-span-2">
+
+      <textarea rows="6" placeholder="Write Message"
+      class="bg-zinc-950 border border-white/10 rounded-2xl px-5 py-4 outline-none focus:border-orange-500 md:col-span-2"></textarea>
+
+      <button class="bg-orange-500 hover:bg-orange-600 px-8 py-4 rounded-lg font-semibold transition md:col-span-2 w-fit">
+
+        Send Message
+
+      </button>
+
+    </form>
+
+  </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer class="bg-black border-t border-white/10 pt-20">
+
+  <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-4 gap-12 pb-16">
+
+    <!-- COL 1 -->
+
+    <div>
+
+      <h2 class="text-4xl font-extrabold mb-5">
+
+        <span class="text-orange-500">METAL</span> RANGE
+
+      </h2>
+
+      <p class="text-gray-400 leading-8">
+
+        Precision-engineered steel and aluminum fabrication company serving global industries.
+
+      </p>
+
+    </div>
+
+    <!-- COL 2 -->
+
+    <div>
+
+      <h3 class="text-2xl font-bold mb-6">
+        Quick Links
+      </h3>
+
+      <div class="space-y-4 text-gray-400">
+
+        <div>Home</div>
+
+        <div>About</div>
+
+        <div>Services</div>
+
+        <div>Projects</div>
+
+        <div>Contact</div>
+
+      </div>
+
+    </div>
+
+    <!-- COL 3 -->
+
+    <div>
+
+      <h3 class="text-2xl font-bold mb-6">
+        Products
+      </h3>
+
+      <div class="space-y-4 text-gray-400">
+
+        <div>Trailer Chassis</div>
+
+        <div>Car Carrier Structures</div>
+
+        <div>Bull Bars</div>
+
+        <div>SKD Assemblies</div>
+
+      </div>
+
+    </div>
+
+    <!-- COL 4 -->
+
+    <div>
+
+      <h3 class="text-2xl font-bold mb-6">
+        Contact
+      </h3>
+
+      <div class="space-y-4 text-gray-400">
+
+        <div>📍 India</div>
+
+        <div>📞 +91 98765 43210</div>
+
+        <div>✉ info@metalrange.com</div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <div class="border-t border-white/10 py-6 text-center text-gray-500">
+
+    © 2026 Metal Range Engineering Pvt Ltd. All Rights Reserved.
+
+  </div>
+
+</footer>
+
+<!-- MOBILE MENU JS -->
+
+<script>
+
+const menuBtn = document.getElementById('menuBtn');
+const mobileMenu = document.getElementById('mobileMenu');
+
+menuBtn.addEventListener('click', () => {
+
+  mobileMenu.classList.toggle('hidden');
+
+});
+
+</script>
+
+</body>
+</html> 

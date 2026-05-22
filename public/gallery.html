@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>Gallery - Metal Range Engineering</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+
+    *{
+      font-family:'Inter',sans-serif;
+    }
+
+    body{
+      background:black;
+      color:white;
+    }
+
+    .hero-bg{
+      background:
+      linear-gradient(rgba(0,0,0,.78),rgba(0,0,0,.78)),
+      url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?q=80&w=1600&auto=format&fit=crop');
+
+      background-size:cover;
+      background-position:center;
+    }
+
+    .gallery-img{
+      overflow:hidden;
+      border-radius:24px;
+    }
+
+    .gallery-img img{
+      transition:.6s ease;
+    }
+
+    .gallery-img:hover img{
+      transform:scale(1.1);
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header class="fixed top-0 left-0 w-full z-50 bg-black/80 backdrop-blur-lg border-b border-white/10">
+
+  <div class="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
+
+    <div>
+
+      <h1 class="text-3xl font-extrabold">
+        <span class="text-orange-500">METAL</span> RANGE
+      </h1>
+
+      <p class="text-xs tracking-[3px] text-gray-400">
+        ENGINEERING PVT LTD
+      </p>
+
+    </div>
+
+    <nav class="hidden md:flex items-center gap-8 font-medium text-sm">
+
+      <a href="index.html" class="hover:text-orange-500 transition">
+        HOME
+      </a>
+
+      <a href="about.html" class="hover:text-orange-500 transition">
+        ABOUT
+      </a>
+
+      <a href="products.html" class="hover:text-orange-500 transition">
+        PRODUCTS
+      </a>
+
+      <a href="oem-manufacturing.html" class="hover:text-orange-500 transition">
+        OEM
+      </a>
+
+      <a href="manufacturing-process.html" class="hover:text-orange-500 transition">
+        PROCESS
+      </a>
+
+      <a href="gallery.html" class="text-orange-500">
+        GALLERY
+      </a>
+
+      
+      <a href="export-markets.html" class="hover:text-orange-500 transition">
+        EXPORT
+      </a>
+
+      <a href="contact.html" class="hover:text-orange-500 transition">
+        CONTACT
+      </a>
+
+    </nav>
+
+    <a href="contact.html"
+    class="hidden md:inline-block bg-orange-500 hover:bg-orange-600 transition px-7 py-3 rounded-lg font-semibold">
+
+      GET A QUOTE
+
+    </a>
+
+  </div>
+
+</header>
+
+<!-- HERO -->
+
+<section class="hero-bg h-[70vh] flex items-center pt-28">
+
+  <div class="max-w-7xl mx-auto px-6">
+
+    <p class="uppercase tracking-[4px] text-orange-400 text-sm mb-5">
+      Our Gallery
+    </p>
+
+    <h1 class="text-6xl md:text-8xl font-extrabold leading-tight mb-6">
+
+      FACTORY & <span class="text-orange-500">FABRICATION</span>
+
+    </h1>
+
+    <p class="text-xl text-gray-300 max-w-3xl leading-9">
+
+      Explore our manufacturing systems, fabrication facilities, industrial projects and export-quality engineering operations.
+
+    </p>
+
+  </div>
+
+</section>
+
+<!-- GALLERY -->
+
+<section class="py-28 bg-black">
+
+  <div class="max-w-7xl mx-auto px-6">
+
+    <div class="text-center mb-20">
+
+      <p class="uppercase tracking-[4px] text-orange-400 text-sm mb-4">
+        Manufacturing Gallery
+      </p>
+
+      <h2 class="text-5xl font-extrabold">
+
+        Inside Our Production Facility
+
+      </h2>
+
+    </div>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+      <!-- IMAGE 1 -->
+
+      <div class="gallery-img">
+
+        <img
+        src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?q=80&w=1400&auto=format&fit=crop"
+        class="h-[450px] w-full object-cover">
+
+      </div>
+
+      <!-- IMAGE 2 -->
+
+      <div class="gallery-img">
+
+        <img
+        src="https://images.unsplash.com/photo-1513828583688-c52646db42da?q=80&w=1400&auto=format&fit=crop"
+        class="h-[450px] w-full object-cover">
+
+      </div>
+
+      <!-- IMAGE 3 -->
+
+      <div class="gallery-img">
+
+        <img
+        src="https://images.unsplash.com/photo-1509391366360-2e959784a276?q=80&w=1400&auto=format&fit=crop"
+        class="h-[450px] w-full object-cover">
+
+      </div>
+
+      <!-- IMAGE 4 -->
+
+      <div class="gallery-img">
+
+        <img
+        src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?q=80&w=1400&auto=format&fit=crop"
+        class="h-[450px] w-full object-cover">
+
+      </div>
+
+      <!-- IMAGE 5 -->
+
+      <div class="gallery-img">
+
+        <img
+        src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?q=80&w=1400&auto=format&fit=crop"
+        class="h-[450px] w-full object-cover">
+
+      </div>
+
+      <!-- IMAGE 6 -->
+
+      <div class="gallery-img">
+
+        <img
+        src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?q=80&w=1400&auto=format&fit=crop"
+        class="h-[450px] w-full object-cover">
+
+      </div>
+
+      <!-- IMAGE 7 -->
+
+      <div class="gallery-img">
+
+        <img
+        src="https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?q=80&w=1400&auto=format&fit=crop"
+        class="h-[450px] w-full object-cover">
+
+      </div>
+
+      <!-- IMAGE 8 -->
+
+      <div class="gallery-img">
+
+        <img
+        src="https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1400&auto=format&fit=crop"
+        class="h-[450px] w-full object-cover">
+
+      </div>
+
+      <!-- IMAGE 9 -->
+
+      <div class="gallery-img">
+
+        <img
+        src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?q=80&w=1400&auto=format&fit=crop"
+        class="h-[450px] w-full object-cover">
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- CTA -->
+
+<section class="py-24 bg-zinc-950 border-y border-white/10">
+
+  <div class="max-w-5xl mx-auto px-6 text-center">
+
+    <h2 class="text-5xl font-extrabold mb-6">
+
+      Looking For OEM Fabrication Support?
+
+    </h2>
+
+    <p class="text-gray-400 text-lg leading-8 mb-10">
+
+      Contact Metal Range Engineering Pvt Ltd for trailer fabrication, aluminum products and export manufacturing solutions.
+
+    </p>
+
+    <a href="contact.html"
+    class="bg-orange-500 hover:bg-orange-600 transition px-10 py-4 rounded-lg font-semibold inline-block">
+
+      Contact Our Team
+
+    </a>
+
+  </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer class="bg-black border-t border-white/10 pt-20">
+
+  <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-4 gap-12 pb-16">
+
+    <div>
+
+      <h2 class="text-4xl font-extrabold mb-5">
+
+        <span class="text-orange-500">METAL</span> RANGE
+
+      </h2>
+
+      <p class="text-gray-400 leading-8">
+
+        Precision-engineered fabrication solutions for industrial and export markets.
+
+      </p>
+
+    </div>
+
+    <div>
+
+      <h3 class="text-2xl font-bold mb-6">
+        Quick Links
+      </h3>
+
+      <div class="space-y-4 text-gray-400">
+
+        <div>Home</div>
+
+        <div>About</div>
+
+        <div>Products</div>
+
+        <div>OEM</div>
+
+      </div>
+
+    </div>
+
+    <div>
+
+      <h3 class="text-2xl font-bold mb-6">
+        Services
+      </h3>
+
+      <div class="space-y-4 text-gray-400">
+
+        <div>Steel Fabrication</div>
+
+        <div>Trailer Structures</div>
+
+        <div>Aluminum Products</div>
+
+        <div>OEM Assemblies</div>
+
+      </div>
+
+    </div>
+
+    <div>
+
+      <h3 class="text-2xl font-bold mb-6">
+        Contact
+      </h3>
+
+      <div class="space-y-4 text-gray-400">
+
+        <div>📞 +91 8502917070</div>
+
+        <div>📞 +91 9045085537</div>
+
+        <div>✉ info@metalrangeengineering.com</div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <div class="border-t border-white/10 py-6 text-center text-gray-500">
+
+    © 2026 Metal Range Engineering Pvt Ltd. All Rights Reserved.
+
+  </div>
+
+</footer>
+
+</body>
+</html>
